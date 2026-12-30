@@ -5,7 +5,7 @@ cat > "$PROJECT/sfdx-project.json" << 'EOF'
 {
   "packageDirectories": [
     {
-      "path": "force-app",
+    "path": "force-app",
       "default": true
     }
   ],
@@ -181,5 +181,9 @@ cat > "$BASE/lwc/accountSearch/accountSearch.js-meta.xml" << 'EOF'
         <target>lightning__HomePage</target>
         <target>lightning__RecordPage</target>
         <target>lightning__Tab</target>
+       <target>lighting Tab</target>
+      <target>lighting Open</target>
+      target>lighting closed</targets>
+  
     </targets>
 </LightningComponentBund>
